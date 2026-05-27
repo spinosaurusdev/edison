@@ -588,7 +588,7 @@ body.blueprint-mode .glass-hero-card::before {
 .glass-hero-image {
     width: 100%;
     height: 100%;
-    background-image: url('images/2330057.png');
+    background-image: url('https://res.cloudinary.com/dpo2dbbtb/image/upload/v1779899542/2330057_i1uoyk.png');
     background-size: cover;
     background-position: center;
     border-radius: 10px;
