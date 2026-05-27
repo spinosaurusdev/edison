@@ -458,12 +458,10 @@ const projectsData = [
         specs: { scale: "1:5", materials_en: "Solid ash wood, Brass fasteners, Vegetable oil finish", materials_fr: "Bois de frêne massif, Attaches en laiton, Fini à l'huile végétale", year: "2022", client: "Exhibition Entry" },
         gallery: [
             "https://res.cloudinary.com/dpo2dbbtb/image/upload/v1779899541/2251155_dywjb2.jpg",
-            "images/20211224_145957.jpg",
-            "images/20211224_150012.jpg",
-            "images/20211224_150030.jpg",
-            "images/20211224_150039.jpg",
-            "images/20211224_150118.jpg",
-            "images/20211224_150215.jpg"
+            "https://res.cloudinary.com/dpo2dbbtb/image/upload/v1779900051/kitchenaid_100/large_484522_uz5uaergdlvcpxupa_wzkx9fv_pjeuev.jpg",
+            "https://res.cloudinary.com/dpo2dbbtb/image/upload/v1779900050/kitchenaid_100/large_484522_tglycncoabdt2adn7txga04oc_ig7llz.jpg",
+            "https://res.cloudinary.com/dpo2dbbtb/image/upload/v1779900047/kitchenaid_100/large_484522_ou2_biciscarrh2rx6janixcn_bcf8tl.jpg",
+            "https://res.cloudinary.com/dpo2dbbtb/image/upload/v1779900046/kitchenaid_100/large_484522_he34yqfntw9mb_hrnbvfymcvg_vuz3cc.jpg"
         ]
     },
      {
