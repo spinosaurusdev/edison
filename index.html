@@ -4,120 +4,86 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Edison Sanchez | Lead Industrial & Space Designer</title>
+  <title>Edison Sanchez - Industrial & Space Design</title>
   <link rel="icon" href="https://res.cloudinary.com/dpo2dbbtb/image/upload/v1749867284/logo_alternativo_ES_sdsd4z.svg"
     type="image/x-icon">
   <meta name="description"
-    content="Portfolio of Edison Sanchez, Lead Industrial Designer based in Mexico City. Specializing in space design, commercial furniture, POP displays, and interior remodeling.">
+    content="Portfolio of Edison Sanchez, Lead Industrial & Space Designer. Precise design for modern environments.">
 
-  <!-- Google Fonts: Outfit (Header), Plus Jakarta Sans (Body), Fira Code (Technical Code) -->
+  <!-- Google Fonts: Hanken Grotesk (Headers), Source Serif 4 (Body), JetBrains Mono (Technical Labels) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&family=Source+Serif+4:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@500&display=swap"
     rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-  <!-- Animated Gradient Background Blobs -->
-  <div class="bg-blobs">
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
-    <div class="blob blob-3"></div>
-  </div>
-
-  <!-- Custom Neon Aura Cursor -->
-  <div class="custom-cursor" id="custom-cursor">
-    <div class="cursor-glow"></div>
-    <div class="cursor-ring"></div>
-  </div>
-
   <!-- Header Navigation -->
   <header class="main-header">
     <div class="container header-container">
       <a href="#" class="logo">
-        <span class="logo-dot"></span> EDISON SANCHEZ
+        <span class="logo-dot"></span> EDISON_SANCHEZ
       </a>
 
       <nav class="nav-links">
-        <a href="#portfolio" data-i18n="nav_index">Index</a>
-        <a href="#about" data-i18n="nav_milestones">Milestones</a>
-        <a href="#skills" data-i18n="nav_specs">Specs</a>
-        <a href="#contact" class="btn-contact-nav" data-i18n="nav_contact">Initiate Link</a>
+        <a href="#portfolio" class="active" data-i18n="nav_index">Projects</a>
+        <a href="#about" data-i18n="nav_milestones">About</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
       </nav>
 
-      <!-- Mode Toggle Switch (Glass vs Cyber Wireframe) -->
-      <div class="toggle-container" title="Switch between Glassmorphism and Neon Wireframe layout">
-        <span class="toggle-label glass-label" data-i18n="mode_glass">Aero Glass</span>
-        <button class="toggle-btn" id="blueprint-toggle" aria-label="Toggle Cyber Wireframe">
-          <span class="toggle-slider"></span>
-        </button>
-        <span class="toggle-label wireframe-label" data-i18n="mode_wireframe">Wireframe</span>
-      </div>
+      <div class="nav-right-controls">
+        <!-- Language Selector -->
+        <div class="lang-selector">
+          <button class="lang-btn active" id="lang-en" aria-label="English">EN</button>
+          <span class="lang-separator">/</span>
+          <button class="lang-btn" id="lang-fr" aria-label="French">FR</button>
+        </div>
 
-      <!-- Language Selector Switcher -->
-      <div class="lang-selector">
-        <button class="lang-btn active" id="lang-en" aria-label="English">EN</button>
-        <span class="lang-separator">/</span>
-        <button class="lang-btn" id="lang-fr" aria-label="French">FR</button>
+        <button class="menu-btn" aria-label="Open menu">☰</button>
       </div>
     </div>
   </header>
 
   <main>
     <!-- Hero Section -->
-    <section class="hero-section">
+    <section class="hero-section" id="about">
+      <div class="grid-overlay"></div>
       <div class="container hero-container">
         <div class="hero-content">
-          <div class="status-badge" data-i18n="hero_status">
-            <span class="pulse-dot"></span> ACTIVE // CDMX_LOCATION
-          </div>
           <h1 class="hero-title" data-i18n="hero_title">
-            Shaping <span class="gradient-text">Space</span>, Product & <span class="gradient-text">Experience</span>.
+            Materializing concepts through the <span class="italic">discipline of industrial design</span>.
           </h1>
-          <p class="hero-description" data-i18n="hero_description">
-            Greetings, my name is Edison Sanchez. I'm an experienced and skilled Industrial Designer and Design Manager
-            bringing an impetuous hunger to design quality, marketable products and spaces that exceed goals. Focus on
-            commercial exhibits, interior remodeling, and POP design.
-          </p>
+          <!-- <p class="hero-description" data-i18n="hero_description">
+            A multi-disciplinary industrial designer focused on the intersection of human-centric furniture and
+            architectural environments. Based in Bogotá, Edison transforms technical constraints into poetic structural
+            forms.
+          </p> -->
           <div class="hero-actions">
-            <a href="#portfolio" class="btn btn-primary" data-i18n="hero_btn_primary">Discover Works</a>
-            <a href="#about" class="btn btn-secondary" data-i18n="hero_btn_secondary">Profile Story</a>
-          </div>
-        </div>
-
-        <div class="hero-visual">
-          <div class="glass-hero-card">
-            <div class="glass-hero-image"></div>
-            <div class="floating-data-panel pt-1">
-              <span class="panel-tag font-code">SYS: CORE_RENDER</span>
-              <span class="panel-value font-code">FPS: 60 // OK</span>
-            </div>
-            <div class="floating-data-panel pt-2">
-              <span class="panel-tag font-code" data-i18n="hero_scale_tag">SCALE</span>
-              <span class="panel-value font-code">AUTO_100%</span>
-            </div>
+            <a href="#portfolio" class="btn btn-primary" data-i18n="hero_btn_primary">View Exhibitions</a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="hero_btn_secondary">Contact</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Portfolio Section -->
+    <!-- Portfolio Gallery -->
     <section id="portfolio" class="portfolio-section">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title" data-i18n="portfolio_title">Design Index</h2>
-          <p class="section-subtitle font-code" data-i18n="portfolio_subtitle">&lt;INDEXED_WORKS&gt;</p>
+          <h2 class="section-title" data-i18n="portfolio_title">Selected Works</h2>
+          <div class="section-line"></div>
+          <p class="section-subtitle font-mono" data-i18n="portfolio_subtitle">&lt;INDEXED_EXHIBITIONS&gt;</p>
         </div>
 
-        <!-- Filters -->
+        <!-- Dynamic Filters -->
         <div class="portfolio-filters" id="portfolio-filters">
-          <!-- Loaded dynamically via JS for localized button titles -->
+          <!-- Loaded dynamically via JS -->
         </div>
 
-        <!-- Grid -->
+        <!-- Project Grid -->
         <div class="portfolio-grid" id="portfolio-grid">
           <!-- Loaded dynamically via JS -->
         </div>
@@ -125,11 +91,12 @@
     </section>
 
     <!-- About & Timeline Section -->
-    <section id="about" class="about-section">
+    <section class="about-section">
       <div class="container about-grid">
         <div class="about-info">
           <h2 class="section-title" data-i18n="about_title">The Story</h2>
-          <p class="section-subtitle font-code" data-i18n="about_subtitle">&lt;PROFILE_OVERVIEW&gt;</p>
+          <p class="section-subtitle font-mono" data-i18n="about_subtitle" style="margin-bottom: 32px;">
+            &lt;PROFILE_OVERVIEW&gt;</p>
           <div class="bio-text" data-i18n="about_bio">
             <p>
               I offer extensive experience as a Full-time Designer, Freelance Designer, and Design Manager. I operate
@@ -161,7 +128,7 @@
             <div class="edu-item">
               <div class="edu-school">Universidad Nacional De Colombia</div>
               <div class="edu-degree" data-i18n="education_degree">Bachelor's Degree in Industrial Design</div>
-              <div class="edu-date">2003 - 2016</div>
+              <div class="edu-date">1996 - 2003</div>
             </div>
           </div>
         </div>
@@ -169,25 +136,27 @@
         <!-- Experience Timeline -->
         <div class="about-experience">
           <h2 class="section-title" data-i18n="experience_title">Milestones</h2>
-          <p class="section-subtitle font-code" data-i18n="experience_subtitle">&lt;PROFESSIONAL_CHRONOLOGY&gt;</p>
+          <p class="section-subtitle font-mono" data-i18n="experience_subtitle" style="margin-bottom: 32px;">
+            &lt;PROFESSIONAL_CHRONOLOGY&gt;</p>
 
           <div class="timeline" id="experience-timeline">
-            <!-- Loaded dynamically via JS to fully localized timelines -->
+            <!-- Loaded dynamically via JS -->
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Technical Specifications (Skills) -->
-    <section id="skills" class="skills-section">
+    <!-- Core Capabilities (Specifications) -->
+    <section class="skills-section" id="skills">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header" style="margin-bottom: 48px;">
           <h2 class="section-title" data-i18n="skills_title">Specifications</h2>
-          <p class="section-subtitle font-code" data-i18n="skills_subtitle">&lt;SKILLS_AND_ENG_PROPERTIES&gt;</p>
+          <div class="section-line"></div>
+          <p class="section-subtitle font-serif" data-i18n="skills_subtitle">&lt;CORE_CAPABILITIES&gt;</p>
         </div>
 
         <div class="skills-grid" id="skills-grid">
-          <!-- Loaded dynamically via JS for skill title and labels translations -->
+          <!-- Loaded dynamically via JS -->
         </div>
       </div>
     </section>
@@ -197,13 +166,13 @@
       <div class="container contact-container">
         <div class="contact-header">
           <h2 class="section-title" data-i18n="contact_title">Establish Link</h2>
-          <p class="section-subtitle font-code" data-i18n="contact_subtitle">&lt;COMMUNICATION_PORTAL&gt;</p>
+          <p class="section-subtitle" style="margin-bottom: 32px;">&lt;COMMUNICATION_PORTAL&gt;</p>
           <p class="contact-lead" data-i18n="contact_lead">
             Available for challenging design commissions, space planning consultancy, and permanent design leadership
             roles.
           </p>
           <div class="elsewhere-box">
-            <span class="font-code">EXT_LINKS:</span>
+            <span>EXT_LINKS:</span>
             <div class="links-row">
               <a href="http://www.linkedin.com/in/edison-sanchez-norato" target="_blank" class="web-link">LinkedIn</a>
               <a href="https://www.coroflot.com/norato" target="_blank" class="web-link">Coroflot</a>
@@ -214,20 +183,20 @@
         <form class="contact-form" id="contact-form">
           <div class="form-row">
             <div class="form-group">
-              <label for="name" class="font-code" data-i18n="form_name_label">SENDER_NAME</label>
+              <label for="name" data-i18n="form_name_label">SENDER_NAME</label>
               <input type="text" id="name" required placeholder="Name/Identity">
             </div>
             <div class="form-group">
-              <label for="email" class="font-code" data-i18n="form_email_label">SENDER_EMAIL</label>
+              <label for="email" data-i18n="form_email_label">SENDER_EMAIL</label>
               <input type="email" id="email" required placeholder="Email channel">
             </div>
           </div>
           <div class="form-group">
-            <label for="subject" class="font-code" data-i18n="form_subject_label">HEADER_SUBJECT</label>
+            <label for="subject" data-i18n="form_subject_label">HEADER_SUBJECT</label>
             <input type="text" id="subject" placeholder="Design Inquiry / Collaboration">
           </div>
           <div class="form-group">
-            <label for="message" class="font-code" data-i18n="form_message_label">TRANSMISSION_BODY</label>
+            <label for="message" data-i18n="form_message_label">TRANSMISSION_BODY</label>
             <textarea id="message" rows="5" required placeholder="Type transmission content..."></textarea>
           </div>
           <button type="submit" class="btn btn-primary" id="btn-submit" data-i18n="form_submit_btn">Initiate
@@ -240,9 +209,37 @@
 
   <!-- Footer -->
   <footer class="main-footer">
-    <div class="container footer-content font-code">
-      <span class="copyright" data-i18n="footer_copyright">&copy; 2026 SPINOSAURUSDEV. SYSTEM SECURED.</span>
-      <span class="sys-status" data-i18n="footer_status">SYS_LINK: ACTIVE // PORT_8080 // VER_5.0</span>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <div class="footer-brand">EDISON_SANCHEZ</div>
+          <p class="footer-desc">
+            Precision design for modern environments. Shaping the future of physical space through architectural rigor
+            and industrial ingenuity.
+          </p>
+          <a href="mailto:spinosaurusdev@gmail.com" class="footer-email">spinosaurusdev@gmail.com</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="nav_index">Projects</h4>
+          <ul>
+            <li><a href="#portfolio">Selected Works</a></li>
+            <li><a href="#about">Bio & Milestones</a></li>
+            <li><a href="#skills">Specifications</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Social</h4>
+          <ul>
+            <li><a href="http://www.linkedin.com/in/edison-sanchez-norato" target="_blank">LinkedIn</a></li>
+            <li><a href="https://www.coroflot.com/norato" target="_blank">Coroflot</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="copyright" data-i18n="footer_copyright">&copy; 2026 STUDIO_ID. SYSTEM SECURED.</span>
+        <span class="sys-status" data-i18n="footer_status">SYS_LINK: ACTIVE // PORT_8080 // VER_5.0</span>
+      </div>
     </div>
   </footer>
 
@@ -254,17 +251,16 @@
         <img id="lightbox-img" src="" alt="Project view">
       </div>
       <div class="lightbox-meta">
-        <div class="lightbox-cat font-code" id="lightbox-cat">CATEGORY</div>
+        <div class="lightbox-cat font-mono" id="lightbox-cat">CATEGORY</div>
         <h3 class="lightbox-title" id="lightbox-title">Project Name</h3>
         <p class="lightbox-desc" id="lightbox-desc">Project details...</p>
-        <div class="lightbox-specs font-code" id="lightbox-specs">
-          <!-- Specs injected dynamically -->
+        <div class="lightbox-specs" id="lightbox-specs">
+          <!-- Injected dynamically -->
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Scripts -->
   <script src="app.js"></script>
 </body>
 
